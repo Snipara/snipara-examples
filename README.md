@@ -6,6 +6,19 @@ This repository keeps public integration examples, MCP discovery metadata, and
 benchmark evidence in one place. It is intentionally small: no customer data,
 private runbooks, internal ranking code, or credentials are included.
 
+## Choose what to try
+
+| Goal | Start with |
+| --- | --- |
+| Connect an agent to project sources | [Hosted MCP example](examples/hosted-mcp/README.md) |
+| Inspect checkpoint handoff evidence | [Checkpoint scenario](proof/checkpoint-handoff-2026-10/README.md) |
+| Reproduce the published context-selection arithmetic | [Frozen benchmark](benchmarks/hosted-context-2026-06/README.md) |
+| Track a new coding task locally | [Companion](https://github.com/Snipara/snipara-companion) |
+| Run isolated repository checks | [Sandbox](https://github.com/Snipara/snipara-sandbox) |
+
+Dated evidence packs describe the exact recorded scenario and versions. They
+are not current service benchmarks or a guarantee for another repository.
+
 ## Start here
 
 - [`proof/checkpoint-handoff-2026-10`](./proof/checkpoint-handoff-2026-10) contains
