@@ -1,4 +1,6 @@
 # snipara-examples
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-snipara-snipara-examples-5988303b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-snipara-snipara-examples-5988303b)
+
 
 **Reproducible examples and evidence for Snipara Project Intelligence.**
 
